@@ -199,6 +199,10 @@ If you use EcoLabel in your research, please cite:
 This research is supported by the Singapore Institute of Technology (SIT) under the Applied Research grant scheme.
 
 ---
+## Sample output file
+<img width="657" height="753" alt="Screenshot 2026-07-28 104732" src="https://github.com/user-attachments/assets/15a6b046-46a0-49ec-bdf6-9b973e90729a" />
+
+
 
 ## License
 
