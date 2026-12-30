@@ -51,13 +51,18 @@ Raw Images / MP4
 
 Tested on 122 crops from a tropical forest deployment (June 2026, WCS Camera Traps dataset):
 
+
 | Metric | Value |
 |---|---|
-| Mean blur improvement (ATCE) | **4.2×** |
-| OVERCAST scene blur improvement | **7.5×** |
-| Expert annotation time reduction (projected, 5k images) | **3.5×** |
-| Scene classification accuracy | 100% (all 122 crops correctly routed) |
+| Mean blur score (Variance of Laplacian), before → after ATCE | 257.36 → 1072.14 |
+| Mean sharpness improvement (ATCE) | **8.5×** (median 9.0×) |
+| Crops with improved sharpness | 110 of 122 (90.2%) |
+| OVERCAST scene sharpness improvement (93 crops) | **7.5×** |
+| Mean BRISQUE, original → ATCE → ATCE + SD (lower is better) | 31.63 → 29.08 → **21.12** |
+| Expert annotation effort reduction (projected, not measured) | **2–5×** |
 | Enhancement revert triggered | 0.8% (1 crop) |
+
+Paper: EcoLabel, CIIS 2026. DOI: 10.1145/3873192.3873202
 
 ---
 
